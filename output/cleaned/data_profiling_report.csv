@@ -1,0 +1,13 @@
+column,dtype,null_count,null_pct,unique_count,min,max,mean,sample_values
+month,object,0,0.0,204,N/A,N/A,N/A,"['2000-01', '2000-02', '2000-03', '2000-04', '2000-05']"
+town,object,0,0.0,26,N/A,N/A,N/A,"['ANG MO KIO', 'BEDOK', 'BISHAN', 'BUKIT BATOK', 'BUKIT MERAH']"
+flat_type,object,0,0.0,7,N/A,N/A,N/A,"['3 ROOM', '4 ROOM', '5 ROOM', 'EXECUTIVE', '2 ROOM']"
+block,object,0,0.0,2139,N/A,N/A,N/A,"['170', '174', '216', '215', '218']"
+street_name,object,0,0.0,531,N/A,N/A,N/A,"['ANG MO KIO AVE 4', 'ANG MO KIO AVE 1', 'ANG MO KIO AVE 10', 'ANG MO KIO AVE 2', 'ANG MO KIO AVE 3']"
+storey_range,object,0,0.0,25,N/A,N/A,N/A,"['07 TO 09', '04 TO 06', '01 TO 03', '10 TO 12', '13 TO 15']"
+floor_area_sqm,object,0,0.0,191,28.0,297.0,96.58,"['69', '61', '73', '67', '68']"
+flat_model,object,0,0.0,20,N/A,N/A,N/A,"['Improved', 'New Generation', 'Model A', 'Standard', 'Apartment']"
+lease_commence_date,object,0,0.0,48,1966,2013,1988.4,"['1986', '1976', '1977', '1981', '1979']"
+resale_price,object,0,0.0,6549,28000.0,1150000.0,314330.67,"['147000', '144000', '159000', '167000', '163000']"
+_source_file,object,0,0.0,3,N/A,N/A,N/A,"['d_43f493c6c50d54243cc1eab0df142d6a.csv', 'd_2d5ff9ea31397b66239f245f57751537.csv', 'd_ea9ed51da2787afaf8e51f827c304208.csv']"
+remaining_lease,object,421854,91.91,50,48.0,97.0,73.91,"['70', '65', '64', '63', '62']"
